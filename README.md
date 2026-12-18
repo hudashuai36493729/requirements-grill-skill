@@ -1,8 +1,8 @@
-# 需求追问skill（requirements-grill-skill）
+# 需求追问 skill（requirements-grill-skill）
 
 **先问清，再开工。**
 
-作品集展示：[需求追问skill · 胡运奇作品集](https://hudashuai36493729.github.io/portfolio/skills.html#requirements-grill-skill)
+作品集展示：[需求追问 skill · 胡运奇作品集](https://hudashuai36493729.github.io/portfolio/skills.html#requirements-grill-skill)
 
 一个在项目开工前持续追问需求的 AI Skill。它一次只问一个真正影响方案的决策，给选项、影响和推荐答案，把模糊想法收敛成一页《需求确认卡》；用户明确确认后，才允许进入项目工作。
 
@@ -34,7 +34,7 @@
 
 | 阶段 | Skill | 产物 |
 | --- | --- | --- |
-| 开工前，先把需求问清 | 需求追问skill | 《需求确认卡》：要做什么、为什么、范围、限制、优先级 |
+| 开工前，先把需求问清 | 需求追问 skill | 《需求确认卡》：要做什么、为什么、范围、限制、优先级 |
 | 需求确认后，建立约束与验收 | project-constraint-skill | 《项目约束卡》《验收剧本》、证据要求 |
 
 需求追问不写验收剧本、不定义详细红线；项目约束不改写已确认的目标和范围。两者可以前后配合，也可以单独使用。
