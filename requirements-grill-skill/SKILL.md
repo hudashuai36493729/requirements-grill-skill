@@ -3,7 +3,7 @@ name: requirements-grill-skill
 description: 在项目开工前持续追问需求，把模糊想法收敛成一页《需求确认卡》，只有用户明确确认或明确要求跳过追问后才允许开工。触发：用户要做一个项目、功能、网站、工具、自动化流程、内容任务或改需求，却还没说清目标、范围、限制和取舍；或用户说“先问清需求 / 别急着做 / 追问一下 / 需求追问 / 需求确认 / grill me”时。
 ---
 
-# 需求追问skill（requirements-grill-skill）
+# 需求追问 skill（requirements-grill-skill）
 
 **先问清，再开工。**
 
