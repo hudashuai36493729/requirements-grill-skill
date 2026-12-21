@@ -2,7 +2,7 @@
 
 **先问清，再开工。**
 
-作品集展示：[需求追问 skill · 胡运奇作品集](https://hudashuai36493729.github.io/portfolio/skills.html#requirements-grill-skill)
+作品集展示：[需求追问 skill · 胡运奇作品集](https://hudashuai36493729.github.io/portfolio/works.html#requirements-grill-skill)
 
 一个在项目开工前持续追问需求的 AI Skill。它一次只问一个真正影响方案的决策，给选项、影响和推荐答案，把模糊想法收敛成一页《需求确认卡》；用户明确确认后，才允许进入项目工作。
 
